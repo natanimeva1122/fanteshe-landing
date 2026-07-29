@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Fanteshe Beauty Salon | ፋንቴሽ ውበት ሳሎን</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=Noto+Serif+Ethiopic:wght@500;600;700&family=Noto+Sans+Ethiopic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ivory:#F7F0E6;
+    --wine:#5C1A2B;
+    --wine-dark:#3E0F1C;
+    --gold:#B8862E;
+    --gold-light:#D9B15C;
+    --emerald:#1F4E3D;
+    --charcoal:#2A2018;
+    --rose:#E8B4A8;
+    --max-w:1120px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--ivory);
+    color:var(--charcoal);
+    font-family:'Inter', sans-serif;
+    line-height:1.6;
+    overflow-x:hidden;
+  }
+  [lang="am"], .am{
+    font-family:'Noto Sans Ethiopic', sans-serif;
+  }
+  h1,h2,h3, .display{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    line-height:1.1;
+    letter-spacing:-0.01em;
+  }
+  [data-am] h1, [data-am] h2, [data-am] h3{
+    font-family:'Noto Serif Ethiopic', serif;
+  }
+  a{color:inherit; text-decoration:none;}
+  img{max-width:100%; display:block;}
+  .wrap{max-width:var(--max-w); margin:0 auto; padding:0 28px;}
+
+  /* Divider — signature tilet-inspired zigzag */
+  .divider{
+    width:100%;
+    height:14px;
+    background:
+      linear-gradient(135deg, var(--gold) 25%, transparent 25%) 0 0/14px 14px,
+      linear-gradient(-135deg, var(--gold) 25%, transparent 25%) 0 0/14px 14px;
+    background-color: var(--ivory);
+    opacity:0.85;
+  }
+  .divider.dark{background-color:var(--wine-dark);}
+
+  /* Header / Lang toggle */
+  header{
+    position:fixed; top:0; left:0; right:0; z-index:50;
+    background:rgba(247,240,230,0.92);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid rgba(184,134,46,0.25);
+  }
+  header .wrap{
+    display:flex; align-items:center; justify-content:space-between;
+    height:64px;
+  }
+  .brandmark{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    font-size:1.15rem;
+    color:var(--wine);
+    letter-spacing:0.02em;
+  }
+  [data-am] .brandmark{font-family:'Noto Serif Ethiopic', serif;}
+  .lang-toggle{
+    display:flex; border:1.5px solid var(--wine); border-radius:999px; overflow:hidden;
+  }
+  .lang-toggle button{
+    font:600 0.8rem/1 'Inter', sans-serif;
+    padding:8px 16px; background:transparent; border:none; cursor:pointer;
+    color:var(--wine); letter-spacing:0.03em;
+  }
+  .lang-toggle button.active{background:var(--wine); color:var(--ivory);}
+
+  /* Hero */
+  .hero{
+    position:relative;
+    min-height:100vh;
+    display:flex; align-items:center;
+    padding-top:64px;
+    background:
+      radial-gradient(ellipse at 30% 20%, rgba(184,134,46,0.18), transparent 55%),
+      linear-gradient(160deg, var(--wine-dark) 0%, var(--wine) 55%, #4a1424 100%);
+    color:var(--ivory);
+    overflow:hidden;
+  }
+  .hero::before{
+    content:"";
+    position:absolute; inset:0;
+    background-image:
+      radial-gradient(circle at 85% 15%, rgba(217,177,92,0.15) 0%, transparent 40%),
+      radial-gradient(circle at 10% 85%, rgba(31,78,61,0.25) 0%, transparent 45%);
+    pointer-events:none;
+  }
+  .hero-frame{
+    position:absolute; inset:18px;
+    border:1px solid rgba(217,177,92,0.35);
+    pointer-events:none;
+  }
+  .hero-inner{
+    position:relative; z-index:2;
+    max-width:640px; padding:120px 0 90px;
+  }
+  .eyebrow{
+    font:700 0.78rem/1 'Inter', sans-serif;
+    letter-spacing:0.22em; text-transform:uppercase;
+    color:var(--gold-light);
+    margin-bottom:22px;
+    display:flex; align-items:center; gap:12px;
+  }
+  .eyebrow::before{content:""; width:32px; height:1px; background:var(--gold-light);}
+  .hero h1{
+    font-size:clamp(2.4rem, 5.6vw, 4.1rem);
+    margin-bottom:24px;
+  }
+  [data-am] .hero h1{font-size:clamp(2.1rem, 5.2vw, 3.5rem); line-height:1.25;}
+  .hero p.sub{
+    font-size:1.15rem;
+    color:rgba(247,240,230,0.82);
+    max-width:480px;
+    margin-bottom:38px;
+    font-weight:400;
+  }
+  .cta-row{display:flex; gap:16px; flex-wrap:wrap;}
+  .btn{
+    display:inline-flex; align-items:center; gap:10px;
+    padding:15px 30px;
+    font:600 0.95rem/1 'Inter', sans-serif;
+    border-radius:2px;
+    cursor:pointer;
+    border:1.5px solid transparent;
+    transition:transform 0.2s ease, background 0.2s ease;
+  }
+  [data-am] .btn{font-family:'Noto Sans Ethiopic', sans-serif;}
+  .btn:hover{transform:translateY(-2px);}
+  .btn-gold{background:var(--gold); color:var(--wine-dark);}
+  .btn-gold:hover{background:var(--gold-light);}
+  .btn-outline{border-color:rgba(247,240,230,0.5); color:var(--ivory);}
+  .btn-outline:hover{border-color:var(--ivory);}
+
+  /* Section generic */
+  section{padding:88px 0;}
+  .section-head{max-width:640px; margin-bottom:56px;}
+  .kicker{
+    font:700 0.75rem/1 'Inter', sans-serif;
+    letter-spacing:0.2em; text-transform:uppercase;
+    color:var(--gold); margin-bottom:14px; display:block;
+  }
+  [data-am] .kicker{font-family:'Noto Sans Ethiopic', sans-serif; letter-spacing:0.02em;}
+  .section-head h2{font-size:clamp(1.9rem, 3.6vw, 2.6rem); color:var(--wine-dark);}
+
+  /* Value prop */
+  .value{background:var(--ivory);}
+  .value-grid{display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center;}
+  .value-body p{font-size:1.08rem; color:#4a3d33; max-width:44ch;}
+  .value-visual{
+    aspect-ratio:4/5;
+    background:
+      linear-gradient(155deg, var(--wine) 0%, var(--wine-dark) 100%);
+    position:relative;
+    border:1px solid var(--gold);
+    display:flex; align-items:center; justify-content:center;
+    color:var(--gold-light);
+    font:500 0.85rem/1.4 'Inter', sans-serif;
+    text-align:center; padding:24px;
+  }
+  .value-visual span{opacity:0.65;}
+
+  /* Services */
+  .services{background:var(--wine-dark); color:var(--ivory);}
+  .services .kicker{color:var(--gold-light);}
+  .services .section-head h2{color:var(--ivory);}
+  .svc-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:rgba(217,177,92,0.25);}
+  .svc-card{
+    background:var(--wine-dark);
+    padding:38px 32px;
+  }
+  .svc-num{
+    font-family:'Fraunces', serif; font-size:2rem; color:var(--gold);
+    margin-bottom:18px; display:block;
+  }
+  .svc-card h3{font-size:1.25rem; margin-bottom:10px; color:var(--ivory);}
+  .svc-card p{color:rgba(247,240,230,0.75); font-size:0.96rem; max-width:36ch;}
+
+  /* Social proof */
+  .proof{background:var(--ivory);}
+  .proof-grid{display:grid; grid-template-columns:1.1fr 1fr; gap:24px; align-items:start; margin-bottom:32px;}
+  .quote-card{
+    background:#fff;
+    border-left:3px solid var(--gold);
+    padding:32px 30px;
+    box-shadow:0 2px 18px rgba(92,26,43,0.06);
+  }
+  .quote-card p.q{
+    font-family:'Fraunces', serif;
+    font-size:1.25rem;
+    color:var(--wine-dark);
+    font-style:italic;
+    margin-bottom:16px;
+  }
+  [data-am] .quote-card p.q{font-family:'Noto Serif Ethiopic', serif; font-style:normal;}
+  .quote-card p.who{font:600 0.85rem/1 'Inter', sans-serif; color:var(--gold); letter-spacing:0.03em;}
+  .stat-line{
+    display:flex; gap:40px; padding-top:8px; flex-wrap:wrap;
+  }
+  .stat-line .num{font-family:'Fraunces', serif; font-size:2.4rem; color:var(--wine); display:block;}
+  .stat-line .lbl{font-size:0.85rem; color:#6b5c4f;}
+
+  /* Gallery */
+  .gallery{background:var(--wine-dark);}
+  .gallery .section-head h2{color:var(--ivory);}
+  .gallery .kicker{color:var(--gold-light);}
+  .gal-grid{display:grid; grid-template-columns:repeat(4, 1fr); gap:10px;}
+  .gal-item{
+    aspect-ratio:3/4;
+    background:linear-gradient(160deg, #6d2338, var(--wine-dark));
+    border:1px solid rgba(217,177,92,0.3);
+    display:flex; align-items:center; justify-content:center;
+    color:rgba(217,177,92,0.55);
+    font:500 0.72rem/1.3 'Inter', sans-serif;
+    text-align:center; padding:10px;
+  }
+  .gal-item:nth-child(3n){background:linear-gradient(160deg, #1F4E3D, #14332a);}
+  .gal-note{
+    margin-top:18px; font-size:0.85rem; color:rgba(247,240,230,0.55);
+  }
+
+  /* CTA / Contact */
+  .contact{
+    background:var(--ivory);
+    text-align:center;
+  }
+  .contact h2{font-size:clamp(2rem, 4vw, 2.8rem); color:var(--wine-dark); margin-bottom:16px;}
+  .contact p{color:#5a4b3f; max-width:46ch; margin:0 auto 34px; font-size:1.05rem;}
+  .contact .cta-row{justify-content:center;}
+  .contact .details{
+    margin-top:44px; display:flex; gap:40px; justify-content:center; flex-wrap:wrap;
+    font-size:0.95rem; color:#5a4b3f;
+  }
+  .contact .details b{color:var(--wine); display:block; font-size:0.75rem; letter-spacing:0.1em; text-transform:uppercase; margin-bottom:4px;}
+  [data-am] .contact .details b{letter-spacing:0.02em;}
+
+  /* Footer */
+  footer{
+    background:var(--wine-dark); color:rgba(247,240,230,0.6);
+    padding:34px 0; text-align:center; font-size:0.85rem;
+  }
+  footer .sample-note{margin-top:10px; font-size:0.78rem; color:rgba(217,177,92,0.7);}
+
+  @media (max-width:760px){
+    .value-grid, .proof-grid{grid-template-columns:1fr;}
+    .svc-grid{grid-template-columns:1fr;}
+    .gal-grid{grid-template-columns:repeat(2,1fr);}
+    .hero-inner{padding:100px 0 70px;}
+    .contact .details{gap:24px;}
+  }
+
+  [data-lang="am"] [data-en]{display:none;}
+  [data-lang="en"] [data-am]{display:none;}
+</style>
+</head>
+<body data-lang="en">
+
+<header>
+  <div class="wrap">
+    <div class="brandmark">
+      <span data-en>Fanteshe Beauty Salon</span>
+      <span data-am>ፋንቴሽ ውበት ሳሎን</span>
+    </div>
+    <div class="lang-toggle">
+      <button id="btn-en" class="active" onclick="setLang('en')">EN</button>
+      <button id="btn-am" onclick="setLang('am')">አማ</button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-frame"></div>
+  <div class="wrap hero-inner">
+    <span class="eyebrow">
+      <span data-en>Fanteshe Beauty Salon</span>
+      <span data-am>ፋንቴሽ ውበት ሳሎን</span>
+    </span>
+    <h1>
+      <span data-en>Feel Like Royalty, For Every Moment That Matters</span>
+      <span data-am>ለሚያምር ቅጽበትዎ ሁሉ እንደ ንግስት ይሁኑ</span>
+    </h1>
+    <p class="sub">
+      <span data-en>Bridal glam, cultural styling, and special-occasion beauty — crafted with the care of family.</span>
+      <span data-am>የሙሽራ ውበት፣ የባህል ስታይል፣ እና ልዩ ቅጽበቶች ውበት — በቤተሰብ እንክብካቤ የተዘጋጀ።</span>
+    </p>
+    <div class="cta-row">
+      <a class="btn btn-gold" href="tel:+251911607200">
+        <span data-en>Book Your Look</span>
+        <span data-am>ቀጠሮ ይያዙ</span>
+      </a>
+      <a class="btn btn-outline" href="#contact">
+        <span data-en>Message on Facebook</span>
+        <span data-am>በፌስቡክ መልእክት ይላኩ</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="divider dark"></div>
+
+<!-- VALUE PROP -->
+<section class="value">
+  <div class="wrap value-grid">
+    <div class="value-body">
+      <span class="kicker">
+        <span data-en>Our Philosophy</span>
+        <span data-am>ፍልስፍናችን</span>
+      </span>
+      <h2 style="margin-bottom:20px; color:var(--wine-dark);">
+        <span data-en>Where Tradition Meets Timeless Glam</span>
+        <span data-am>ባህል ከዘመናዊ ውበት ጋር የሚገናኝበት</span>
+      </h2>
+      <p data-en>At Fanteshe, beauty isn't rushed. Whether it's a wedding, a Meskel or Timkat celebration, or a moment you simply want to remember, every look is styled with warmth, skill, and an eye for detail — the kind of care our clients keep coming back for.</p>
+      <p data-am>በፋንቴሽ፣ ውበት አይቸኩልም። ሰርግ ቢሆን፣ የመስቀል ወይም የጥምቀት በዓል ቢሆን፣ ወይም ማስታወስ የሚፈልጉት ቅጽበት ቢሆን፣ እያንዳንዱ ገጽታ በእንክብካቤ፣ በክህሎት እና በዝርዝር ትኩረት ይሰራል — ደንበኞቻችን ደጋግመው የሚመለሱበት ምክንያት።</p>
+    </div>
+    <div class="value-visual">
+      <span data-en>[ Bridal styling photo ]</span>
+      <span data-am>[ የሙሽራ ስታይል ፎቶ ]</span>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker"><span data-en>What We Offer</span><span data-am>የምናቀርበው</span></span>
+      <h2><span data-en>Our Signature Styling</span><span data-am>የእኛ ልዩ ስታይል</span></h2>
+    </div>
+  </div>
+  <div class="svc-grid">
+    <div class="svc-card">
+      <span class="svc-num">01</span>
+      <h3><span data-en>Bridal Hair &amp; Makeup</span><span data-am>የሙሽራ ፀጉር እና ሜካፕ</span></h3>
+      <p><span data-en>Full bridal glam for your big day, from soft natural looks to full traditional styling.</span>
+      <span data-am>ለልዩ ቀንዎ ሙሉ የሙሽራ ውበት፣ ከለስላሳ ተፈጥሯዊ እስከ ሙሉ ባህላዊ ስታይል።</span></p>
+    </div>
+    <div class="svc-card">
+      <span class="svc-num">02</span>
+      <h3><span data-en>Cultural &amp; Holiday Styling</span><span data-am>የባህል እና በዓል ስታይል</span></h3>
+      <p><span data-en>Habesha kemis-ready hair and makeup for Meskel, Timkat, weddings, and celebrations.</span>
+      <span data-am>ለመስቀል፣ ለጥምቀት፣ ለሰርግ እና ለበዓላት የሚስማማ የሀበሻ ቀሚስ ፀጉር እና ሜካፕ።</span></p>
+    </div>
+    <div class="svc-card">
+      <span class="svc-num">03</span>
+      <h3><span data-en>Special-Occasion Updos</span><span data-am>ልዩ ቅጽበት ጠጉር አሰራር</span></h3>
+      <p><span data-en>Elegant curls, braids, and crowned styles for parties, photoshoots, and events.</span>
+      <span data-am>ለፓርቲዎች፣ ፎቶ ሾት እና ዝግጅቶች የሚያምሩ ጠምዛዛ ፀጉሮች እና ዘውድ ስታይሎች።</span></p>
+    </div>
+    <div class="svc-card">
+      <span class="svc-num">04</span>
+      <h3><span data-en>Photoshoot Glam</span><span data-am>የፎቶ ሾት ውበት</span></h3>
+      <p><span data-en>Camera-ready makeup and styling for portraits and professional shoots.</span>
+      <span data-am>ለፎቶግራፍ እና ሙያዊ ሾት ዝግጁ የሆነ ሜካፕ እና ስታይል።</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL PROOF -->
+<section class="proof">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker"><span data-en>Client Love</span><span data-am>የደንበኞች ግምገማ</span></span>
+      <h2><span data-en>What Our Clients Say</span><span data-am>ደንበኞቻችን ምን ይላሉ</span></h2>
+    </div>
+    <div class="proof-grid">
+      <div class="quote-card">
+        <p class="q" data-en>"Best hospitality for customers, very talented and lovely — keep up the good work Fanteshe."</p>
+        <p class="q" data-am>"ለደንበኞች ምርጥ እንግዳ ተቀባይነት፣ በጣም ችሎታ ያላቸው እና ተወዳጅ — ጥሩ ስራችሁን ቀጥሉበት።"</p>
+        <p class="who">— Feruz M.</p>
+      </div>
+      <div class="quote-card">
+        <p class="q" data-en>"I love her! Best salon, everything was on point!!"</p>
+        <p class="q" data-am>"እወዳታለሁ! ምርጥ ሳሎን፣ ሁሉም ነገር በትክክል ነበር!!"</p>
+        <p class="who">— Kali C.</p>
+      </div>
+    </div>
+    <div class="stat-line">
+      <div><span class="num">94%</span><span class="lbl" data-en>recommend Fanteshe</span><span class="lbl" data-am>ይመክራሉ</span></div>
+      <div><span class="num">26+</span><span class="lbl" data-en>happy clients on Facebook</span><span class="lbl" data-am>ደስተኛ ደንበኞች በፌስቡክ</span></div>
+      <div><span class="num">10K+</span><span class="lbl" data-en>community following</span><span class="lbl" data-am>ተከታዮች</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker"><span data-en>Our Work</span><span data-am>ስራችን</span></span>
+      <h2><span data-en>A Look Inside Fanteshe</span><span data-am>የፋንቴሽ አንድ እይታ</span></h2>
+    </div>
+    <div class="gal-grid">
+      <div class="gal-item"><span data-en>Bridal look</span><span data-am>የሙሽራ ገጽታ</span></div>
+      <div class="gal-item"><span data-en>Traditional kemis styling</span><span data-am>ባህላዊ ቀሚስ ስታይል</span></div>
+      <div class="gal-item"><span data-en>Crowned updo</span><span data-am>ዘውድ ጠጉር</span></div>
+      <div class="gal-item"><span data-en>Holiday glam</span><span data-am>የበዓል ውበት</span></div>
+      <div class="gal-item"><span data-en>Photoshoot styling</span><span data-am>ፎቶ ሾት ስታይል</span></div>
+      <div class="gal-item"><span data-en>Curled updo</span><span data-am>ጠምዛዛ ጠጉር</span></div>
+      <div class="gal-item"><span data-en>Event makeup</span><span data-am>የዝግጅት ሜካፕ</span></div>
+      <div class="gal-item"><span data-en>Client portrait</span><span data-am>የደንበኛ ፎቶ</span></div>
+    </div>
+    <p class="gal-note"><span data-en>Real client photos to be added from Fanteshe's own gallery.</span><span data-am>ትክክለኛ የደንበኛ ፎቶዎች ከፋንቴሽ ገጽ ይታከላሉ።</span></p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- CONTACT -->
+<section class="contact">
+  <div class="wrap">
+    <span class="kicker" style="justify-content:center; display:flex;"><span data-en>Get In Touch</span><span data-am>ያግኙን</span></span>
+    <h2><span data-en>Ready to Feel Fabulous?</span><span data-am>ውብ ለመሆን ዝግጁ ነዎት?</span></h2>
+    <p><span data-en>Book your appointment today and let us bring your vision to life.</span><span data-am>ዛሬ ቀጠሮዎን ይያዙ እና ራዕይዎን እውን እናደርግልዎት።</span></p>
+    <div class="cta-row">
+      <a class="btn btn-gold" href="tel:+251911607200" style="background:var(--wine); color:var(--ivory);">
+        <span data-en>Call Now — 091 160 7200</span>
+        <span data-am>አሁን ይደውሉ — 091 160 7200</span>
+      </a>
+    </div>
+    <div class="details">
+      <div><b data-en>Phone</b><b data-am>ስልክ</b>091 160 7200</div>
+      <div><b data-en>Email</b><b data-am>ኢሜይል</b>fantishsalon@gmail.com</div>
+      <div><b data-en>Location</b><b data-am>አድራሻ</b><span data-en>Addis Ababa</span><span data-am>አዲስ አበባ</span></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <span data-en>Fanteshe Beauty Salon · Addis Ababa</span>
+      <span data-am>ፋንቴሽ ውበት ሳሎን · አዲስ አበባ</span>
+    </div>
+    <div class="sample-note">
+      <span data-en>This is an unsolicited sample landing page created by Possible Technology.</span>
+      <span data-am>ይህ ናሙና ገጽ ያለ ትዕዛዝ በ Possible Technology የተዘጋጀ ነው።</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  function setLang(lang){
+    document.body.setAttribute('data-lang', lang);
+    document.getElementById('btn-en').classList.toggle('active', lang==='en');
+    document.getElementById('btn-am').classList.toggle('active', lang==='am');
+    document.documentElement.lang = lang;
+  }
+</script>
+
+</body>
+</html>
